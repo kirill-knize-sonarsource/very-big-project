@@ -1,0 +1,6 @@
+{
+    "sonarlint.connectedMode.project": {
+        "connectionId": "LOCAL",
+        "projectKey": "Very-Big-Project"
+    }
+}
